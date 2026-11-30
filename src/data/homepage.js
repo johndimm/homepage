@@ -123,6 +123,21 @@ const homepage = [
     {
         "id": "8",
         "year": "2020",
+        "name": "breakdown",
+        "title": "Breakdown",
+        "subtitle": "slice and dice any dataset by its dimensions",
+        "blurb": "A tool for slicing and dicing data — click a dimension to open it, click a value to filter, and every choice generates a new report backed by metrics.",
+        "accent": "#14b8a6",
+        "platform": "React/Nextjs, sql.js",
+        "video": "https://youtu.be/Utme6aFwtxM",
+        "thumbnail": "/image/breakdown_thumb_2.jpg",
+        "poster": "/image/breakdown_thumb_2.jpg",
+        "url": "https://breakdown.johndimm.org/",
+        "github": "https://github.com/johndimm/breakdown"
+    },
+    {
+        "id": "9",
+        "year": "2020",
         "name": "filterpanel",
         "title": "filterpanel",
         "subtitle": "generates a filterpanel from a csv file",

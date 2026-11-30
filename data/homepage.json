@@ -78,19 +78,6 @@
         "github": "https://github.com/johndimm/filterpanel"
     },
     {
-        "id": "7",
-        "year": "2020",
-        "name": "breakdown",
-        "title": "BREAKDOWN FOR EMPOWER",
-        "subtitle": "google chrome extension",
-        "platform": "",
-        "video": "",
-        "thumbnail": "https://www.johndimm.com/images/breakdown_thumb.png",
-        "poster": "",
-        "url": "https://chromewebstore.google.com/detail/breakdown-for-empower-for/npkcbabhgmplkmaaljpcbombbgkggilm?pli=1",
-        "github": "https://github.com/johndimm/breakdown"
-    },
-    {
         "id": "8",
         "year": "2020",
         "name": "whatlooksgood",
