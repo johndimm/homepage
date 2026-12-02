@@ -25,7 +25,7 @@ const Index = () => {
             </div>
 
             <footer className={styles.gardenFooter}>
-                <span className={styles.gardenCopy}>© 2026 John Dimm</span>
+                <span className={styles.gardenCopy}>© 2027 John Dimm</span>
                 <Link href="/about" className={styles.gardenAbout}>about me</Link>
             </footer>
         </div>
