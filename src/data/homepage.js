@@ -76,6 +76,22 @@ const homepage = [
         "github": "https://github.com/johndimm/Careers"
     },
     {
+        "id": "11",
+        "year": "2026",
+        "name": "future-news",
+        "title": "Future News",
+        "subtitle": "five scenarios for a thousand years",
+        "blurb": "It's December 8, 2026. From here, the future branches into five radically different timelines — optimistic, apocalyptic, divine, hostile aliens, and friendly aliens — each told across thirteen front pages spanning a millennium.",
+        "accent": "#c4a000",
+        "platform": "HTML/CSS, Claude",
+        "video": "",
+        "thumbnail": "/image/future-news-thumb.jpg",
+        "poster": "/image/future-news-thumb.jpg",
+        "imageBg": "#121212",
+        "url": "https://johndimm.github.io/future-news/",
+        "github": "https://github.com/johndimm/future-news"
+    },
+    {
         "id": "6",
         "year": "2026",
         "name": "gradual-daylight-saving",
