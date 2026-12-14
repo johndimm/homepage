@@ -13,7 +13,7 @@ const Header = ({ showCloseButton }) => {
             <div className={styles.leftside}>
                 <Link href="/" >
                     <div className={styles.logo}>
-                        <img src="/image/logo.png" alt="John Dimm" />
+                        <img src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/image/logo.png`} alt="John Dimm" />
                     </div>
                 </Link>
                 <Link href="/" >

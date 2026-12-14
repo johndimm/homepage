@@ -14,6 +14,7 @@ const showField = (item, field) => {
 }
 
 const Detail = ({ item }) => {
+    const bp = process.env.NEXT_PUBLIC_BASE_PATH || '';
     const urlHtml = showField(item, "url")
     const githubHtml = showField(item, 'github')
     const videoHtml = showField(item, "video")
@@ -26,7 +27,7 @@ const Detail = ({ item }) => {
             <div className={styles.title}><a href={item.url}>{item.title}</a></div>
             <div className={styles.subtitle}>{item.subtitle}</div>
             <div><a href={item.url}>
-                <img src={item.poster} alt={item.title} />
+                <img src={`${bp}${item.poster}`} alt={item.title} />
             </a>
             </div>
             <div className={styles.description}>

@@ -7,7 +7,7 @@ const Index = () => {
     return (
         <div className={styles.garden}>
             <header className={styles.gardenHeader}>
-                <img className={styles.gardenLogo} src="/image/logo.png" alt="John Dimm" />
+                <img className={styles.gardenLogo} src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/image/logo.png`} alt="John Dimm" />
                 <div>
                     <div className={styles.gardenName}>John Dimm</div>
                     <div className={styles.gardenTitle}>Full Stack Lead &amp; Data Engineer</div>

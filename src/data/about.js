@@ -3,7 +3,7 @@ import styles from "@/styles/Index.module.css";
 const About = () => {
     return <div className={styles.about}>
         <div className={styles.picture}>
-            <img src="/image/headshot1.jpg" alt="John Dimm profile photo" />
+            <img src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/image/headshot1.jpg`} alt="John Dimm profile photo" />
             <div>Pacific Beach 2025</div>
         </div>
 

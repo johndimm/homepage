@@ -4,6 +4,7 @@ import styles from '@/styles/Index.module.css';
 const Card = ({ item }) => {
     const accent = item.accent || '#6366f1';
     const isExternal = !!item.url;
+    const bp = process.env.NEXT_PUBLIC_BASE_PATH || '';
     const href = item.url || `/${item.name}`;
 
     const Wrapper = isExternal ? 'a' : Link;
@@ -21,7 +22,7 @@ const Card = ({ item }) => {
                 >
                     <img
                         className={`${styles.appCardImage} ${item.imageBg ? styles.appCardImageContain : ''}`}
-                        src={item.poster || item.thumbnail}
+                        src={`${bp}${item.poster || item.thumbnail}`}
                         alt={item.title}
                         style={item.imagePosition ? { objectPosition: item.imagePosition } : undefined}
                     />
