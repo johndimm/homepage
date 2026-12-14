@@ -182,6 +182,21 @@ const homepage = [
         "github": "https://github.com/johndimm/silverage"
     },
     {
+        "id": "12",
+        "year": "2026",
+        "name": "test-datasets",
+        "title": "Test Datasets",
+        "subtitle": "a catalog of CSV and SQLite datasets for testing apps",
+        "blurb": "A central catalog of test datasets — CSV, TSV, and SQLite — with links to Filterpanel, Breakdown, and Google Sheets for each one.",
+        "accent": "#059669",
+        "platform": "HTML/JS",
+        "video": "",
+        "thumbnail": "/image/test-datasets.png",
+        "poster": "/image/test-datasets.png",
+        "url": "https://test-datasets.johndimm.org/",
+        "github": "https://github.com/johndimm/test-datasets"
+    },
+    {
         "id": "10",
         "name": "resumes",
         "title": "Resumes",
